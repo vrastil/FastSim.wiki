@@ -2,16 +2,13 @@ Welcome to the Adhesion-Approximation wiki!
 
 ## CPU & Memory requirements
 ***
-`Mesh-pot = 256; Mesh-anal = 512; Num-par = 256; Num-steps = 25, Num-print = 6`
 
-**Zel'dovich:** `CPU time = 601, Wall time = 163, CPUs = 4`
-
-**Frozen flow:** `CPU time = 831, Wall time = 224, CPUs = 4`
-
-**Frozen potential:** 
-
-**Adhesion:** 
-
-**Frozen potential particle-particle:** 
+| Approximation| `Mesh-pot` | `Mesh-anal` | `Num-par` | `Num-steps` | `Num-print` | `CPU time` | `Wall time` | `CPUs`
+| --- | --- |  --- |  --- | --- | --- | --- | --- | --- |
+| ZA | 256 | 512 | 256 | 25 | 6 | **601** | 163 | 4|
+| FF | 256 | 512 | 256 | 25 | 6 | **831** | 224 | 4|
+| FP |  |  |  |  |  |  | | |
+| AA |  |  |  |  |  |  | | |
+| FP-pp |  |  |  |  |  |  | | |
 
 ***
